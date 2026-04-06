@@ -1,0 +1,30 @@
+name = "yaml"
+version = "0.1.0"
+defaultTargets = ["yaml"]
+testDriver = "yamlTest"
+
+[[require]]
+name = "Parser"
+git = "https://github.com/fgdorais/lean4-parser"
+
+[leanOptions]
+pp.unicode.fun = true # pretty-prints `fun a ↦ b`
+autoImplicit = false
+
+[[lean_lib]]
+name = "Yaml"
+
+[[lean_lib]]
+name = "Test"
+
+[[lean_exe]]
+name = "yaml"
+root = "Main"
+
+[[lean_exe]]
+name = "yaml-test"
+root = "Test"
+
+[[lean_exe]]
+name = "yamlTest"
+root = "Test"
