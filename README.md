@@ -14,3 +14,11 @@ name = "Yaml"
 git = "https://github.com/chrisflav/lean-yaml"
 rev = "master"
 ```
+
+## Tests
+
+The tests are run in CI. To run them locally, you can use:
+
+```bash
+lake test
+```
