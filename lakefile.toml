@@ -22,9 +22,5 @@ name = "yaml"
 root = "Main"
 
 [[lean_exe]]
-name = "yaml-test"
-root = "Test"
-
-[[lean_exe]]
 name = "yamlTest"
 root = "Test"
